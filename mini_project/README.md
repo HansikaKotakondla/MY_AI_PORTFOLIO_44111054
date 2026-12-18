@@ -62,4 +62,4 @@ See [`docs/evaluation-note.md`](docs/evaluation-note.md) for the evaluator-facin
 
 ## Live app
 
-Add the Streamlit Community Cloud URL here after deployment.
+https://myaiportfolio44111054-vx24bmhndpsqdzqrvjhkvc.streamlit.app/
